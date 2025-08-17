@@ -1,0 +1,760 @@
+<!-- /*
+* Bootstrap 5
+* Template Name: Furni
+* Template Author: Untree.co
+* Template URI: https://untree.co/
+* License: https://creativecommons.org/licenses/by/3.0/
+*/ -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="author" content="Untree.co">
+  <link rel="shortcut icon" href="favicon.png">
+
+  <meta name="description" content="" />
+  <meta name="keywords" content="bootstrap, bootstrap4" />
+
+		<!-- Bootstrap CSS -->
+		<link href="css/bootstrap.min.css" rel="stylesheet">
+		<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+		<link href="css/tiny-slider.css" rel="stylesheet">
+		<link href="css/style.css" rel="stylesheet">
+		  <link rel="stylesheet" href="css/about.css">
+		<title>Furni Free Bootstrap 5 Template for Furniture and Interior Design Websites by Untree.co </title>
+	</head>
+
+	<body>
+		<style>
+      /* Remove sand background - make everything white */
+body {
+  background-color: #ffffff !important;
+}
+
+.values-section,
+.timeline-section,
+section {
+  background-color: #ffffff !important;
+}
+			 /* Footer */
+.footer {
+    background-color: #fff;
+    padding: 60px 0 30px;
+    border-top: 1px solid #eee;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--burgundy);
+    margin-bottom: 15px;
+    display: block;
+}
+
+.footer-about p {
+    color: var(--light-text);
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.footer-heading {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--dark-text);
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--light-text);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--rust);
+}
+
+
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+    color: var(--light-text);
+    font-size: 14px;
+}
+
+/* Responsive Footer */
+@media (max-width: 992px) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ========== GENERAL NAVBAR STYLING ========== */
+.custom-navbar {
+  background: #ffffff !important;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.custom-navbar .navbar-brand {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.custom-navbar .navbar-brand > span {
+  font-size: 28px;
+  font-weight: 600;
+  color: #871B29;
+  margin-left: 10px;
+  opacity: 0.9;
+  vertical-align: middle;
+  font-family: 'Pacifico', cursive;
+}
+
+/* ========== LOGO IMAGE ========== */
+.logo-img {
+  height: 60px;
+  width: auto;
+  transform: scale(1.5);
+  transform-origin: left center;
+}
+
+/* ========== NAV TOGGLER ICON ========== */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba%280, 0, 0, 0.7%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ========== NAV LINKS ========== */
+.custom-navbar-nav .nav-link {
+  font-weight: 500;
+  color: #61191C !important;
+  opacity: 0.6;
+  transition: 0.3s ease;
+}
+
+.custom-navbar-nav .nav-link:hover,
+.custom-navbar-nav .nav-item.active .nav-link {
+  opacity: 1;
+}
+
+/* ========== MOBILE RESPONSIVE FIXES ========== */
+@media (max-width: 768px) {
+  .logo-img {
+    transform: scale(1); /* Remove scaling for mobile */
+    height: 45px;
+  }
+
+  #navbarsFurni {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+  }
+
+  .custom-navbar-nav .nav-link {
+    display: block;
+    padding: 10px 0;
+  }
+}
+.hero {
+  background: linear-gradient(135deg, #A0616A 0%, #8B2635 100%);
+  color: white;
+  padding: 40px 0;
+  position: relative;
+  overflow: hidden;
+  margin-top: 20px;
+  min-height: 180px;
+  height: auto;
+}
+
+/* Diagonal cream overlay - responsive */
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #F5F1ED 0%, #EDE7E0 100%);
+  clip-path: polygon(40% 0%, 100% 0%, 100% 100%, 70% 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+  min-height: 120px;
+  flex-wrap: wrap;
+}
+
+.hero-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 250px;
+}
+
+.bag-icon {
+  width: 70px;
+  height: 70px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+}
+
+.bag-icon i {
+  font-size: 24px;
+  color: white;
+}
+
+.hero-text h1 {
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 300;
+  margin-bottom: 8px;
+  color: white;
+  line-height: 1.2;
+}
+
+.hero-text p {
+  font-size: clamp(14px, 3vw, 18px);
+  opacity: 0.9;
+  color: white;
+  line-height: 1.4;
+}
+
+.collection-text {
+  text-align: right;
+  color: #A0616A;
+  margin-right: 40px;
+  position: relative;
+  z-index: 3;
+  flex-shrink: 0;
+}
+
+.collection-text .small {
+  font-size: clamp(10px, 2vw, 12px);
+  opacity: 0.7;
+  letter-spacing: 2px;
+  margin-bottom: 2px;
+  font-weight: 500;
+}
+
+.collection-text .large {
+  font-size: clamp(16px, 3vw, 22px);
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+  .hero {
+    height: auto;
+    min-height: 160px;
+    padding: 30px 0;
+  }
+  
+  .hero::after {
+    clip-path: polygon(50% 0%, 100% 0%, 100% 100%, 80% 100%);
+  }
+  
+  .collection-text {
+    margin-right: 15px;
+  }
+  
+  .bag-icon {
+    width: 60px;
+    height: 60px;
+    margin-right: 20px;
+  }
+  
+  .bag-icon i {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 20px 0;
+    min-height: 140px;
+  }
+  
+  .hero-content {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .hero-left {
+    width: 100%;
+    min-width: auto;
+  }
+  
+  .collection-text {
+    align-self: flex-end;
+    margin-right: 0;
+    text-align: right;
+  }
+  
+  .hero::after {
+    clip-path: polygon(60% 0%, 100% 0%, 100% 100%, 90% 100%);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 120px;
+    padding: 15px 0;
+  }
+  
+  .hero-content {
+    gap: 10px;
+  }
+  
+  .bag-icon {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+  }
+  
+  .bag-icon i {
+    font-size: 18px;
+  }
+  
+  .hero::after {
+    clip-path: polygon(70% 0%, 100% 0%, 100% 100%, 95% 100%);
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-text h1 {
+    font-size: 24px;
+  }
+  
+  .hero-text p {
+    font-size: 14px;
+  }
+  
+  .collection-text .small {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+  
+  .collection-text .large {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+}
+		</style>
+
+		<!-- Start Header/Navigation -->
+				<!-- Start Header/Navigation -->
+<nav class="custom-navbar navbar navbar-expand-md navbar-light bg-white container-fluid">
+  <a class="navbar-brand d-flex align-items-center" href="index.html">
+    <img src="Novey looks/WhatsApp_Image_2025-05-20_at_12.45.40_PM-removebg-preview.png" alt="Novey" class="logo-img">
+    <span>Novey</span>
+  </a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsFurni" aria-controls="navbarsFurni" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarsFurni">
+    <ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0">
+      <li><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+      <li class="nav-item active"><a class="nav-link" href="about.html">About us</a></li>
+      <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+      
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+    </ul>
+
+    <ul class="custom-navbar-cta navbar-nav ms-md-4">
+      <li class="nav-item"><a class="nav-link" href="#"><img src="images/user.svg" alt="User"></a></li>
+      <li class="nav-item"><a class="nav-link" href="cart.html"><img src="images/cart.svg" alt="Cart"></a></li>
+    </ul>
+  </div>
+</nav>
+<!-- End Header/Navigation -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Hero Section - About Us Banner -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="bag-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <div class="hero-text">
+          <h1>About Us</h1>
+          <p>Discover our story and passion for fashion</p>
+        </div>
+      </div>
+      <div class="collection-text">
+        <div class="small">NOVEY</div>
+        <div class="large">COLLECTION</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+		
+
+		<!-- Start Why Choose Us Section -->
+		<!--<div class="why-choose-section">
+			<div class="container">
+				<div class="row justify-content-between align-items-center">
+					<div class="col-lg-6">
+						<h2 class="section-title">Why Choose Us</h2>
+						<p>NOVEY was born from the spaces in-between those quiet, uncertain moments where doubt and determination collide. It’s a brand built not in a boardroom, but from instinct, grit, and a relentless drive to create something real. Here, minimalism isn’t about less for less’s sake; it’s about intention, precision, and emotion woven into every stitch</p>
+
+						<div class="row my-5">
+							<div class="col-6 col-md-6">
+								<div class="feature">
+									<div class="icon">
+										<img src="images/truck.svg" alt="Image" class="imf-fluid">
+									</div>
+									<h3>Perfect Fit, Always:</h3>
+									<p>Thoughtfully size-exclusive, with special attention to hip measurements for women. Two fit options to ensure zero compromise just choose and wear, no second guessing.</p><br>While our debut collection celebrates the modern woman a quietly powerful expression of femininity and confidence NOVEY is not defined by boundaries. We’re constantly exploring new ideas, themes, and designs, embracing fluidity beyond gender, style, or trend.</br>
+								</div>
+							</div>
+
+								<div class="col-6 col-md-6">
+								<div class="feature">
+									<div class="icon">
+										<img src="images/bag.svg" alt="Image" class="imf-fluid">
+									</div>
+									<h3>Custom, Like You:</h3>
+									<p>From minor tweaks to entirely new designs we bring your vision to life. No limits on creativity.</p>
+								</div>
+							</div>
+
+							<div class="col-6 col-md-6">
+								<div class="feature">
+									<div class="icon">
+										<img src="images/support.svg" alt="Image" class="imf-fluid">
+									</div>
+									<h3>Built Different:</h3>
+									<p>We dont follow trends we build with meaning. NOVEY blends emotion, detail, and sharp design for those who dress with intention.</p>
+								</div>
+							</div>
+
+							<div class="col-6 col-md-6">
+								<div class="feature">
+									<div class="icon">
+										<img src="images/return.svg" alt="Image" class="imf-fluid">
+									</div>
+									<h3>Limited Pieces, Never Mass-Produced:</h3>
+									<p>Every piece is handcrafted and in small batches. What you wear is truly one of a kind.</p>
+								</div>
+							</div>
+
+						</div>
+					</div>
+
+					<div class="col-lg-5">
+						<div class="img-wrap">
+							<img src="images/why-choose-us-img.jpg" alt="Image" class="img-fluid">
+						</div>
+					</div>
+
+				</div>
+			</div>
+		</div>
+		 End Why Choose Us Section -->
+		 <!-- Values Section -->
+  <section class="values-section py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>Quality First</h3>
+            <p>We craft lasting pieces using the finest materials and skilled artisans</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h3>Sustainability</h3>
+            <p>Our commitment to sustainable fashion drives every decision we make.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <h3>Style & Comfort</h3>
+            <p>We believe fashion should be both beautiful and comfortable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+		<!-- Start Team Section -->
+		<!--<div class="untree_co-section">
+			<div class="container">
+
+				<div class="row mb-5">
+					<div class="col-lg-5 mx-auto text-center">
+						<h2 class="section-title">Our Team</h2>
+					</div>
+				</div>
+
+				<div class="row">
+
+					
+ Start Column 2 -->
+					
+					<!--<div class="col-12 col-md-6 col-lg-3 mb-5 mb-md-0">
+						<img src="images/person_2.jpg" class="img-fluid mb-5">
+
+						<h3 clas><a href="#"><span class="">Jeremy</span> Walker</a></h3>
+            <span class="d-block position mb-4">CEO, Founder, Atty.</span>
+            <p>Separated they live in.
+            Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+            <p class="mb-0"><a href="#" class="more dark">Learn More <span class="icon-arrow_forward"></span></a></p>
+
+					</div> 
+					 End Column 2 -->
+
+					
+
+					<!-- Start Column 4 -->
+					<!-- <div class="col-12 col-md-6 col-lg-3 mb-5 mb-md-0">
+						<img src="images/person_4.jpg" class="img-fluid mb-5">
+
+						<h3 clas><a href="#"><span class="">Kathryn</span> Ryan</a></h3>
+            <span class="d-block position mb-4">CEO, Founder, Atty.</span>
+            <p>Separated they live in.
+            Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+            <p class="mb-0"><a href="#" class="more dark">Learn More <span class="icon-arrow_forward"></span></a></p>
+
+          
+					</div> 
+				 End Column 4 -->
+
+					
+
+					<!-- </div>
+			</div>
+		</div> 
+		End Team Section -->
+
+
+		
+
+		<!-- Start Testimonial Slider -->
+		<!--<div class="testimonial-section before-footer-section">
+			<div class="container">
+				<div class="row">
+					<div class="col-lg-7 mx-auto text-center">
+						<h2 class="section-title">Testimonials</h2>
+					</div>
+				</div>
+
+				<div class="row justify-content-center">
+					<div class="col-lg-12">
+						<div class="testimonial-slider-wrap text-center">
+
+							<div id="testimonial-nav">
+								<span class="prev" data-controls="prev"><span class="fa fa-chevron-left"></span></span>
+								<span class="next" data-controls="next"><span class="fa fa-chevron-right"></span></span>
+							</div>
+
+							<div class="testimonial-slider">
+								
+								<div class="item">
+									<div class="row justify-content-center">
+										<div class="col-lg-8 mx-auto">
+
+											<div class="testimonial-block text-center">
+												<blockquote class="mb-5">
+													<p>&ldquo;Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Integer convallis volutpat dui quis scelerisque.&rdquo;</p>
+												</blockquote>
+
+												<div class="author-info">
+													<div class="author-pic">
+														<img src="images/person-1.png" alt="Maria Jones" class="img-fluid">
+													</div>
+													<h3 class="font-weight-bold">Maria Jones</h3>
+													<span class="position d-block mb-3">CEO, Co-Founder, XYZ Inc.</span>
+												</div>
+											</div>
+
+										</div>
+									</div>
+								</div> 
+								 END item -->
+
+								<!--<div class="item">
+									<div class="row justify-content-center">
+										<div class="col-lg-8 mx-auto">
+
+											<div class="testimonial-block text-center">
+												<blockquote class="mb-5">
+													<p>&ldquo;Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Integer convallis volutpat dui quis scelerisque.&rdquo;</p>
+												</blockquote>
+
+												<div class="author-info">
+													<div class="author-pic">
+														<img src="images/person-1.png" alt="Maria Jones" class="img-fluid">
+													</div>
+													<h3 class="font-weight-bold">Maria Jones</h3>
+													<span class="position d-block mb-3">CEO, Co-Founder, XYZ Inc.</span>
+												</div>
+											</div>
+
+										</div>
+									</div>
+								</div> 
+								END item -->
+
+								<!--<div class="item">
+									<div class="row justify-content-center">
+										<div class="col-lg-8 mx-auto">
+
+											<div class="testimonial-block text-center">
+												<blockquote class="mb-5">
+													<p>&ldquo;Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Integer convallis volutpat dui quis scelerisque.&rdquo;</p>
+												</blockquote>
+
+												<div class="author-info">
+													<div class="author-pic">
+														<img src="images/person-1.png" alt="Maria Jones" class="img-fluid">
+													</div>
+													<h3 class="font-weight-bold">Maria Jones</h3>
+													<span class="position d-block mb-3">CEO, Co-Founder, XYZ Inc.</span>
+												</div>
+											</div>
+
+										</div>
+									</div>
+								</div> 
+								 END item -->
+
+							<!--</div>
+
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		End Testimonial Slider -->
+	<!-- Timeline Section -->
+<section class="timeline-section py-5">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Our Journey</h2>
+    <div class="timeline">
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <h4>The Beginning</h4>
+          <p>What started as a humble upcycling project between two siblings turned into a shared dream laying the foundation for Novey with belief, grit, and heart.</p>
+        </div>
+      </div>
+      <div class="timeline-item right">
+        <div class="timeline-content">
+          <h4>A Brand with Purpose</h4>
+          <p>We didn’t start with big money or big plans—just belief. Belief that every stitch can tell a story, and one meaningful piece can outshine a thousand mass-made ones.</p>
+        </div>
+      </div>
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <h4>More Than Fashion</h4>
+          <p>At Novey, we don’t follow trends. We experiment. We evolve. This debut womenswear drop is just the beginning a chapter in a much bigger story still being written.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+		
+
+				 <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <span class="footer-logo">Novey</span>
+                    <p>We believe in crafting timeless pieces that speak softly but carry strength for anyone who doesn't follow the crowd. Every stitch matters because they leave an imprint on your path.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-column">
+                    <h4 class="footer-heading">About us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-column">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Knowledge base</a></li>
+                        <li><a href="#">Live chat</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+               
+          
+            
+        </div>
+    </footer>
+
+		<script src="js/bootstrap.bundle.min.js"></script>
+		<script src="js/tiny-slider.js"></script>
+		<script src="js/custom.js"></script>
+	</body>
+
+</html>

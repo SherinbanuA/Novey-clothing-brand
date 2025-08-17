@@ -1,0 +1,2041 @@
+<!-- /*
+* Bootstrap 5
+* Template Name: Furni
+* Template Author: Untree.co
+* Template URI: https://untree.co/
+* License: https://creativecommons.org/licenses/by/3.0/
+*/ -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="author" content="Untree.co">
+  <link rel="shortcut icon" href="favicon.png">
+
+  <meta name="description" content="" />
+  <meta name="keywords" content="bootstrap, bootstrap4" />
+
+		<!-- Bootstrap CSS -->
+		<link href="css/bootstrap.min.css" rel="stylesheet">
+		<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+		<link href="css/tiny-slider.css" rel="stylesheet">
+		<link href="css/style.css" rel="stylesheet">
+     
+		<title>Furni Free Bootstrap 5 Template for Furniture and Interior Design Websites by Untree.co </title>
+          <style>/* Shop Page Styles */
+.shop-page {
+  display: block;
+}
+body {
+  overflow-x: hidden;
+  position: relative;
+background-color: #fff; }
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 300;
+  margin-bottom: 50px;
+  color: #4d321e;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  position: relative;
+  height: 450px;
+  overflow: hidden;
+  background: #f8f8f8;
+  border-radius:10px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  backdrop-filter: blur(10px);
+}
+
+.wishlist-btn:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+.wishlist-btn svg {
+  transition: all 0.3s ease;
+}
+
+.wishlist-btn:hover svg {
+  stroke: #e74c3c;
+  fill: #e74c3c;
+}
+
+.product-info {
+  padding: 25px;
+  text-align: center;
+  background: white;
+}
+
+.product-name {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #333;
+}
+
+.product-price {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Product Detail Page Styles */
+.product-page {
+  display: none;
+  background: white;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.product-detail {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.product-images {
+  display: flex;
+  flex-direction: column;
+  gap: 5px; /* SET TO 0 - no space between elements */
+}
+
+.thumbnail-images {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin: 0; /* REMOVE ALL MARGINS */
+  padding: 0; /* REMOVE ALL PADDING */
+}
+
+.thumbnail {
+  width: 80px;
+  height: 100px;
+}
+
+.thumbnail {
+  width: 100px;
+  height: 120px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #f8f8f8;
+}
+
+.thumbnail.active {
+  border-color: #333;
+  box-shadow: 0 0 0 1px #333;
+}
+
+.thumbnail:hover {
+  border-color: #666;
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.thumbnail:hover img {
+  transform: scale(1.05);
+}
+
+.main-image {
+  position: relative;
+  max-width: 600px;
+  background: #f8f8f8;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.main-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.wishlist-btn-large {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.wishlist-btn-large:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+.wishlist-btn-large:hover svg {
+  stroke: #e74c3c;
+  fill: #e74c3c;
+}
+
+.product-info-detail {
+  flex: 1;
+  padding: 0 20px;
+  max-width: 500px;
+}
+
+.product-title {
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.product-price-large {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.product-description {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e5e5;
+  line-height: 1.6;
+  color: #666;
+}
+
+.size-guide {
+  margin-bottom: 25px;
+}
+
+.size-guide-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.size-guide-link:hover {
+  color: #666;
+}
+
+.selection-section {
+  margin-bottom: 25px;
+}
+
+.selection-label {
+  font-weight: 500;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.color-options,
+.size-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.color-option,
+.size-option {
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 45px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.color-option:hover,
+.size-option:hover {
+  border-color: #333;
+  background: #f8f8f8;
+}
+
+.color-option.active,
+.size-option.active {
+  border-color: #333;
+  background: #333;
+  color: white;
+}
+
+.quantity-selection {
+  margin-bottom: 30px;
+}
+
+.quantity-controls {
+  display: inline-flex;
+  border: 1px solid #ccc;
+  align-items: center;
+  background: white;
+}
+
+.quantity-btn {
+  padding: 12px 16px;
+  border: none;
+  background: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  width: 45px;
+  color: #333;
+}
+
+.quantity-btn:hover {
+  background: #f5f5f5;
+}
+
+.quantity-btn:first-child {
+  border-right: 1px solid #ccc;
+}
+
+.quantity-btn:last-child {
+  border-left: 1px solid #ccc;
+}
+
+.quantity {
+  padding: 12px 16px;
+  min-width: 60px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  background: white;
+}
+
+.add-to-cart-btn {
+  width: 100%;
+  padding: 15px;
+  background: #666;
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.add-to-cart-btn:hover {
+  background: #333;
+  transform: translateY(-1px);
+}
+
+.dispatch-info {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.section-header {
+  width: 100%;
+  padding: 5px 0 !important;  /* Force very small padding */
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #333;
+  transition: color 0.3s ease;
+  margin: 0 !important;  /* Remove any margins */
+}
+
+.section {
+  border-bottom: 1px solid #e5e5e5;
+  margin: 0 !important;  /* Remove any margins */
+  padding: 0 !important;  /* Remove any padding */
+}
+
+.collapsible-sections {
+  border-top: 1px solid #e5e5e5;
+  margin: 0 !important;  /* Remove any margins */
+  padding: 0 !important;  /* Remove any padding */
+}
+
+.section-header:hover {
+  color: #666;
+}
+
+.chevron {
+  transition: transform 0.3s ease;
+  color: #666;
+}
+
+.section-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.section-content.active {
+  max-height: 300px;
+  padding-bottom: 20px;
+}
+
+.section-content p {
+  line-height: 1.6;
+  color: #666;
+}
+
+.whatsapp-btn {
+  border: 1px solid #333;
+  background: white;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.whatsapp-btn:hover {
+  background: #333;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.expert-help {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+  margin-top: 40px;
+}
+
+.expert-help h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.whatsapp-btn-large {
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  padding: 15px 30px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.whatsapp-btn-large:hover {
+  background: white;
+  color: #333;
+  transform: translateY(-2px);
+}
+
+/* Loading States */
+.loading {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+/* Smooth Transitions */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-in-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .container {
+    padding: 15px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+
+  .product-detail {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .product-detail {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .product-images {
+    flex-direction: column;
+  }
+
+  .thumbnail-images {
+    flex-direction: row;
+    order: 2;
+    overflow-x: auto;
+    padding: 10px 0;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .thumbnail {
+    flex-shrink: 0;
+    width: 80px;
+    height: 100px;
+  }
+
+  .main-image {
+    order: 1;
+    max-width: 100%;
+  }
+
+  .product-info-detail {
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .product-title {
+    font-size: 1.5rem;
+  }
+
+  .product-price-large {
+    font-size: 1.3rem;
+  }
+
+  .size-options,
+  .color-options {
+    gap: 5px;
+  }
+
+  .size-option,
+  .color-option {
+    padding: 10px 12px;
+    min-width: 40px;
+    font-size: 13px;
+  }
+
+  .expert-help {
+    padding: 30px 15px;
+  }
+
+  .expert-help h2 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 10px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .product-card {
+    margin: 0 auto;
+    max-width: 350px;
+  }
+
+  .product-info {
+    padding: 20px 15px;
+  }
+
+  .product-name {
+    font-size: 1.1rem;
+  }
+
+  .product-price {
+    font-size: 1.2rem;
+  }
+
+  .page-title {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+  }
+
+  .product-title {
+    font-size: 1.3rem;
+  }
+
+  .quantity-controls {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .expert-help {
+    padding: 25px 10px;
+  }
+
+  .section-header {
+    font-size: 13px;
+    padding: 15px 0;
+  }
+
+  .whatsapp-btn,
+  .whatsapp-btn-large {
+    padding: 12px 20px;
+    font-size: 13px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .wishlist-btn,
+  .wishlist-btn-large,
+  .add-to-cart-btn,
+  .whatsapp-btn,
+  .whatsapp-btn-large {
+    display: none;
+  }
+
+  .expert-help {
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+  }
+
+  .product-detail {
+    flex-direction: column;
+  }
+
+  .thumbnail-images {
+    display: none;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .product-card {
+    border: 2px solid #000;
+  }
+
+  .color-option,
+  .size-option {
+    border: 2px solid #000;
+  }
+
+  .add-to-cart-btn {
+    background: #000;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus Styles for Accessibility */
+button:focus,
+.product-card:focus {
+  outline: 2px solid #4a90e2;
+  outline-offset: 2px;
+}
+
+.back-link:focus {
+  outline: 2px solid #4a90e2;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Custom Scrollbar */
+.thumbnail-images::-webkit-scrollbar {
+  height: 6px;
+}
+
+.thumbnail-images::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.thumbnail-images::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.thumbnail-images::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+}
+
+.modal h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.size-chart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.size-chart-table th,
+.size-chart-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.size-chart-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.customization-form {
+    display: grid;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.measurements-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.customization-btn {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    padding: 12px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: background-color 0.3s;
+}
+
+.customization-btn:hover {
+    background-color: #e9ecef;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.modal-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.modal-btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.modal-btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .measurements-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .modal-content {
+        margin: 10% auto;
+        width: 95%;
+    }
+  }
+ /* Simple Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+}
+
+.modal-box {
+    background: white;
+    margin: 50px auto;
+    padding: 20px;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 8px;
+    position: relative;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.size-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+.size-table th, .size-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.size-table th {
+    background: #f5f5f5;
+}
+
+.custom-input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.modal-btn {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-blue { background: #007bff; color: white; }
+.btn-gray { background: #6c757d; color: white; }
+.btn-green { background: #28a745; color: white; }
+
+.measurements-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+    .measurements-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.back-btn {
+    background-color: #8B2635;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 20px;
+    margin-top:30px
+}
+
+.back-btn:hover {
+    background-color: #fff;
+}
+.back-to-shop {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #4d321e;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.back-to-shop:hover {
+  color: #6e1f2a; /* Darker shade on hover */
+  text-decoration: underline;
+}
+
+.back-to-shop i {
+  margin-right: 6px; /* Space between icon and text */
+}
+
+.page-nav {
+  padding: 10px 0;
+  text-align: left; /* Adjust to 'center' or 'right' if needed */
+}
+   /* Footer */
+.footer {
+    background-color: #fff;
+    padding: 60px 0 30px;
+    border-top: 1px solid #eee;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--burgundy);
+    margin-bottom: 15px;
+    display: block;
+}
+
+.footer-about p {
+    color: var(--light-text);
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.footer-heading {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--dark-text);
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: var(--light-text);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--rust);
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-link {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--light-tan);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--burgundy);
+    transition: all 0.3s;
+}
+
+.social-link:hover {
+    background-color: var(--burgundy);
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #eee;
+    color: var(--light-text);
+    font-size: 14px;
+}
+
+/* Responsive Footer */
+@media (max-width: 992px) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+         /* Newsletter */
+        .newsletter {
+            padding: 80px 0;
+            background-color: #5a0000;
+            color: #fff;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .newsletter p {
+            font-size: 16px;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+
+        .newsletter-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            gap: 10px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .newsletter-form input:focus {
+            outline: none;
+        }
+
+        .newsletter-form button {
+            background-color: #a05b3c;
+            color: #fff;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 5px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .newsletter-form button:hover {
+            background-color: #8a4e33;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ========== GENERAL NAVBAR STYLING ========== */
+.custom-navbar {
+  background: #ffffff !important;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.custom-navbar .navbar-brand {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.custom-navbar .navbar-brand > span {
+  font-size: 28px;
+  font-weight: 600;
+  color: #871B29;
+  margin-left: 10px;
+  opacity: 0.9;
+  vertical-align: middle;
+  font-family: 'Pacifico', cursive;
+}
+
+/* ========== LOGO IMAGE ========== */
+.logo-img {
+  height: 60px;
+  width: auto;
+  transform: scale(1.5);
+  transform-origin: left center;
+}
+
+/* ========== NAV TOGGLER ICON ========== */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba%280, 0, 0, 0.7%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ========== NAV LINKS ========== */
+.custom-navbar-nav .nav-link {
+  font-weight: 500;
+  color: #61191C !important;
+  opacity: 0.6;
+  transition: 0.3s ease;
+}
+
+.custom-navbar-nav .nav-link:hover,
+.custom-navbar-nav .nav-item.active .nav-link {
+  opacity: 1;
+}
+
+/* ========== MOBILE RESPONSIVE FIXES ========== */
+@media (max-width: 768px) {
+  .logo-img {
+    transform: scale(1); /* Remove scaling for mobile */
+    height: 45px;
+  }
+
+  #navbarsFurni {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+  }
+
+  .custom-navbar-nav .nav-link {
+    display: block;
+    padding: 10px 0;
+  }
+}
+
+
+
+</style>
+	</head>
+
+	<body>
+
+		<!-- Start Header/Navigation -->
+		<!-- Start Header/Navigation -->
+<nav class="custom-navbar navbar navbar-expand-md navbar-light bg-white container-fluid">
+  <a class="navbar-brand d-flex align-items-center" href="index.html">
+    <img src="Novey looks/WhatsApp_Image_2025-05-20_at_12.45.40_PM-removebg-preview.png" alt="Novey" class="logo-img">
+    <span>Novey</span>
+  </a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsFurni" aria-controls="navbarsFurni" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarsFurni">
+    <ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0">
+      <li><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item active"><a class="nav-link" href="shop.html">Shop</a></li>
+      <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+      <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+      
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+    </ul>
+
+    <ul class="custom-navbar-cta navbar-nav ms-md-4">
+      <li class="nav-item"><a class="nav-link" href="#"><img src="images/user.svg" alt="User"></a></li>
+      <li class="nav-item"><a class="nav-link" href="cart.html"><img src="images/cart.svg" alt="Cart"></a></li>
+    </ul>
+  </div>
+</nav>
+<!-- End Header/Navigation -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+	<div class="shop-hero">
+        <img src="Novey looks/Frame11.png" alt="Hero Banner" >
+</div>
+
+
+
+		
+ <!-- Product Grid Section -->
+      <div class="container">
+        <!-- Navigation -->
+       <div class="page-nav" id="pageNav">
+      <a href="shop.html" class="back-to-shop">
+        <i class="fas fa-arrow-left"></i> Back To Shop
+      </a>
+</div>
+      
+
+ <!-- Shop Page -->
+        <div class="shop-page" id="shopPage">
+            <h1 class="page-title">Our Collection</h1>
+            <div class="product-grid">
+                <!-- Product 1: Amber Hour -->
+                <div class="product-card" onclick="showProductPage(0)">
+                    <div class="product-image">
+                        <img src="Novey looks/Amber hour 01.jpeg" alt="Amber Hour">
+                        <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(0)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Amber Hour</h3>
+                        <p class="product-price">₹4,999</p>
+                    </div>
+                </div>
+
+                <!-- Product 2: Citrine Slip -->
+                <div class="product-card" onclick="showProductPage(1)">
+                    <div class="product-image">
+                        <img src="Novey looks/Citrine slip 07.jpeg" alt="citrine slip">
+                        <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(1)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Citrine Slip</h3>
+                        <p class="product-price">₹2,499</p>
+                    </div>
+                </div>
+
+                <!-- Product 3: Emerald Ease -->
+                <div class="product-card" onclick="showProductPage(2)">
+                    <div class="product-image">
+                        <img src="Novey looks/Emerald ease 12.jpeg" alt="Emerald Ease">
+                        <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(2)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Emerald Ease</h3>
+                        <p class="product-price">₹1,899</p>
+                    </div>
+                </div>
+
+                <!-- Product 4: Maroon Hour-->
+                <div class="product-card" onclick="showProductPage(3)">
+                    <div class="product-image">
+                        <img src="Novey looks/Maroon hour 18.jpeg" alt="Maroon Hour">
+                        <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(3)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Maroon Hour</h3>
+                        <p class="product-price">₹2,899</p>
+                    </div>
+                </div>
+
+                <!-- Product 5: Siren Set -->
+                <div class="product-card" onclick="showProductPage(4)">
+                    <div class="product-image">
+                        <img src="Novey looks/Siren set 22.jpeg" alt="Siren Set">
+                        <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(4)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Siren Set</h3>
+                        <p class="product-price">₹3,299</p>
+                    </div>
+                </div>
+
+                <!-- Product 6: Slit Statement -->
+                <div class="product-card" onclick="showProductPage(5)">
+                    <div class="product-image">
+                        <img src="Novey looks/Slit statement 28.jpeg" alt="Slit Statement">
+                        <button class="wishlist-btn" onclick="event.stopPropagation(); toggleWishlist(5)">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Slit Statement</h3>
+                        <p class="product-price">₹2,199</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Detail Page -->
+        <div class="product-page" id="productPage">
+            <div class="product-detail">
+                <div class="product-images">
+                  <div class="main-image">
+                    <img id="mainImage" src="Novey looks/Amber hour 02.jpeg" alt="Product Image">
+                    <button class="wishlist-btn-large" onclick="toggleWishlist()">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </button>
+                    
+                </div>
+                    <div class="thumbnail-images">
+                        <div class="thumbnail active" onclick="changeImage(0)">
+                            <img src="Novey looks/Amber hour 02.jpeg" alt="View 1">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage(1)">
+                            <img src="Novey looks/Amber hour 03.jpeg" alt="View 2">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage(2)">
+                            <img src="Novey looks/Amber hour 04 copy.jpeg" alt="View 3">
+                        </div>
+                        <div class="thumbnail" onclick="changeImage(3)">
+                            <img src="Novey looks/Amber hour 05.jpeg" alt="View 4">
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="product-info-detail">
+                    <h1 class="product-title" id="productTitle">Product Name</h1>
+                    <p class="product-price-large" id="productPrice">₹0</p>
+
+                    <div class="product-description">
+                        <p id="productDescription">Product description will appear here.</p>
+                    </div>
+
+                   <div class="size-guide">
+    <a href="#" class="size-guide-link" onclick="showSizeChart()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="9" y1="9" x2="15" y2="15"></line>
+            <line x1="15" y1="9" x2="9" y2="15"></line>
+        </svg>
+        Size Guide
+    </a>
+</div>
+
+                    <div class="selection-section">
+                        <p class="selection-label">Color : <span id="selectedColor">Black</span></p>
+                        <div class="color-options" id="colorOptions">
+                            <!-- Color options will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="selection-section">
+                        <p class="selection-label">Size</p>
+                        <div class="size-options" id="sizeOptions">
+                            <!-- Size options will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="quantity-selection">
+                        <div class="quantity-controls">
+                            <button class="quantity-btn" onclick="decreaseQuantity()">-</button>
+                            <span class="quantity" id="quantity">1</span>
+                            <button class="quantity-btn" onclick="increaseQuantity()">+</button>
+                        </div>
+                    </div>
+                    <button class="customization-btn" onclick="showCustomization()" style="width: 100%; padding: 12px; margin-bottom: 10px; background: #f8f9fa; border: 1px solid #ddd; border-radius: 4px; cursor: pointer;">
+    ✂️ CUSTOMIZE YOUR DRESS
+</button>
+                    <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+                    <p class="dispatch-info" id="dispatchInfo">Dispatched in 2-3 days</p>
+
+                    <div class="collapsible-sections">
+                     
+
+                        <div class="section">
+                            <button class="section-header" onclick="toggleSection('washCare')">
+                                <span>Wash Care</span>
+                                <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6,9 12,15 18,9"></polyline>
+                                </svg>
+                            </button>
+                            <div class="section-content" id="washCare">
+                                <p id="washCareText">Wash care instructions will appear here.</p>
+                            </div>
+                        </div>
+
+                        <div class="section">
+                            <button class="section-header" onclick="toggleSection('shipping')">
+                                <span>Shipping & Return</span>
+                                <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6,9 12,15 18,9"></polyline>
+                                </svg>
+                            </button>
+                            <div class="section-content" id="shipping">
+                                <p>Free shipping on all orders above ₹2000. Standard delivery takes 3-5 business days. Returns accepted within 7 days of delivery in original condition.</p>
+                            </div>
+                        </div>
+
+                        <div class="section">
+                            <button class="section-header" onclick="toggleSection('customOrder')">
+                                <span>Custom Made to Order</span>
+                                <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6,9 12,15 18,9"></polyline>
+                                </svg>
+                            </button>
+                            <div class="section-content" id="customOrder">
+                                <p>At THE ROK, we understand that every individual is unique, which is why we offer personalized customization for our products. From suits to dresses, we tailor each piece according to your given measurements, ensuring a perfect fit that complements your body shape and style preferences.</p>
+                                <button class="whatsapp-btn" onclick="contactWhatsApp()">WhatsApp Us</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="expert-help">
+                <h2>Need Expert Help?</h2>
+                <button class="whatsapp-btn-large" onclick="contactWhatsApp()">WhatsApp Us</button>
+            </div>
+        </div>
+    </div>
+ <!-- Size Chart Modal (with customize button) -->
+<div id="sizeModal" class="modal" onclick="hideSizeChart()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+        <span class="close-btn" onclick="hideSizeChart()">&times;</span>
+        <h2>SIZE CHART</h2>
+        <h3>Women's Size Chart</h3>
+        <table class="size-table">
+            <tr><th>Size</th><th>Bust</th><th>Waist</th><th>Hips</th><th>Length</th></tr>
+            <tr><td>XS</td><td>32"</td><td>24"</td><td>34"</td><td>36"</td></tr>
+            <tr><td>S</td><td>34"</td><td>26"</td><td>36"</td><td>37"</td></tr>
+            <tr><td>M</td><td>36"</td><td>28"</td><td>38"</td><td>38"</td></tr>
+            <tr><td>L</td><td>38"</td><td>30"</td><td>40"</td><td>39"</td></tr>
+            <tr><td>XL</td><td>40"</td><td>32"</td><td>42"</td><td>40"</td></tr>
+        </table>
+        <button class="modal-btn btn-green" onclick="openCustomizeFromSizeChart()">CUSTOMIZE</button>
+    </div>
+</div>
+
+<!-- Customization Modal (with size chart + form) -->
+<div id="customModal" class="modal" onclick="hideCustomization()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+        <span class="close-btn" onclick="hideCustomization()">&times;</span>
+        <h2>Customize Your Dress</h2>
+        
+        <h3>Size Chart</h3>
+        <table class="size-table">
+            <tr><th>Size</th><th>Bust</th><th>Waist</th><th>Hips</th><th>Length</th></tr>
+            <tr><td>XS</td><td>32"</td><td>24"</td><td>34"</td><td>36"</td></tr>
+            <tr><td>S</td><td>34"</td><td>26"</td><td>36"</td><td>37"</td></tr>
+            <tr><td>M</td><td>36"</td><td>28"</td><td>38"</td><td>38"</td></tr>
+            <tr><td>L</td><td>38"</td><td>30"</td><td>40"</td><td>39"</td></tr>
+            <tr><td>XL</td><td>40"</td><td>32"</td><td>42"</td><td>40"</td></tr>
+        </table>
+
+        <h3>Custom Measurements</h3>
+        <div class="measurements-grid">
+            <input type="text" id="bust" class="custom-input" placeholder="Bust (inches)">
+            <input type="text" id="waist" class="custom-input" placeholder="Waist (inches)">
+            <input type="text" id="hips" class="custom-input" placeholder="Hips (inches)">
+            <input type="text" id="length" class="custom-input" placeholder="Length (inches)">
+        </div>
+        
+        <div style="display: flex; gap: 10px;">
+            <button class="modal-btn btn-gray" onclick="hideCustomization()">Cancel</button>
+            <button class="modal-btn btn-blue" onclick="saveCustomization()">Apply Customization</button>
+        </div>
+    </div>
+</div>
+
+    <script>
+        // Product data
+        const products = [
+    {
+        id: 0,
+        name: "Amber Hour",
+        price: 4999,
+        description: "Amber Hour is a draped co-ord set featuring a sculpted top with asymmetric foldings and fluid, high-waisted pants that elongate the silhouette. Designed to hug and flow in all the right places, the set moves like liquid gold effortless yet elevated. Its lustrous finish catches the light beautifully, making it perfect for i parties, luxe dinners, or night events where subtle drama is key",
+        colors: ["Black", "Gold", "Silver"],
+        sizes: ["XS", "S", "M", "L", "XL"],
+        dispatchTime: "5-7 days",
+        washCare: "Dry clean only. Store hanging in a garment bag to maintain shape. Avoid direct sunlight when storing.",
+        images: [
+            "Novey looks/Amber hour 02.jpeg",  // Main image for dress 1
+            "Novey looks/Amber hour 03.jpeg",
+            "Novey looks/Amber hour 04.jpeg",
+            "Novey looks/Amber hour 05.jpeg"
+        ]
+    },
+    {
+        id: 1,
+        name: "Citrine Slip",
+        price: 2499,
+        description: "The Citrine Slip is your spotlight moment. Designed in a luminous neon-citrine hue with a subtle gloss finish, this halter neck slip dress skims the body with effortless ease. Its minimalist cut contrasts its electric color, creating a look that’s both high-impact and high-fashion. Made for after-dark glamour, rooftop nights, or events where all eyes should be on you, the Citrine Slip is where sleek design meets radiant energy",
+        colors: ["Floral Blue", "Floral Pink", "Floral White"],
+        sizes: ["XS", "S", "M", "L", "XL"],
+        dispatchTime: "2-3 days",
+        washCare: "Machine wash cold on gentle cycle. Do not bleach. Hang to dry. Iron on low if needed.",
+        images: [
+            "Novey looks/Citrine slip 07.jpeg",  // Main image for dress 2
+            "Novey looks/Citrine slip 08.jpeg",
+            "Novey looks/Citrine slip 09.jpeg",
+            "Novey looks/Citrine slip 10.jpeg"
+        ]
+    },
+    {
+        id: 2,
+        name: "Emerald Ease",
+        price: 1899,
+        description: "Emerald Ease is the definition of understated charm a breezy, linen-cotton blend mini dress in a rich, earthy green tone that brings comfort and confidence together. With its relaxed silhouette, clean neckline, and subtle tailoring, this piece feels as effortless as it looks elevated. It’s perfect for sunlit brunches, weekend strolls, or slow summer evenings where ease and elegance go hand in hand.",
+        colors: ["Navy", "Beige", "Olive"],
+        sizes: ["XS", "S", "M", "L", "XL"],
+        dispatchTime: "2-3 days",
+        washCare: "Machine wash cold. Tumble dry low. Warm iron if needed.",
+        images: [
+            "Novey looks/Emerald ease 12.jpeg",  // Main image for dress 3
+            "Novey looks/Emerald ease 13.jpeg",
+            "Novey looks/Emerald ease 14.jpeg",
+            "Novey looks/Emerald ease 15.jpeg"
+        ]
+    },
+    {
+        id: 3,
+        name: "Maroon Hour",
+        price: 2899,
+        description: "Romantic yet grounded, Maroon Hour is a timeless slip dress elevated by a delicately shirred bodice and slender adjustable straps for a custom fit. Crafted in a deep maroon tone that flatters all skin tones, this piece hugs softly at the top and flows with ease below, offering a silhouette that feels both sculpted and fluid. Ideal for candlelit evenings or moments that call for effortless elegance, Maroon Hour is your go-to for refined femininity with a quiet edge.",
+        colors: ["Black", "Navy", "Charcoal"],
+        sizes: ["XS", "S", "M", "L", "XL"],
+        dispatchTime: "3-4 days",
+        washCare: "Dry clean recommended. Can be hand washed cold and laid flat to dry. Cool iron if needed.",
+        images: [
+            "Novey looks/Maroon hour 18.jpeg",  // Main image for dress 4
+            "Novey looks/Maroon hour 19.jpeg",
+            "Novey looks/Maroon hour 20.jpeg",
+            "Novey looks/Maroon hour 21.jpeg"
+        ]
+    },
+    {
+        id: 4,
+        name: "Siren Set",
+        price: 3299,
+        description: "The Siren Set is a sultry, sculpted co-ord designed to make an entrance. In a rich, chocolate brown tone, the strapless top features structured lines that accentuate the bust, paired with matching tailored pants that elongate the frame. Minimal yet magnetic, this set blends modern sensuality with bold sophistication perfect for after-dark plans, luxe events, or anytime you want to move with quiet power and undeniable presence.",
+        colors: ["Boho Print", "Sunset Orange", "Earth Tone"],
+        sizes: ["XS", "S", "M", "L", "XL"],
+        dispatchTime: "3-5 days",
+        washCare: "Hand wash cold separately. Do not wring. Lay flat to dry in shade. Iron on low heat if needed.",
+        images: [
+            "Novey looks/Siren set 22.jpeg",  // Main image for dress 5
+            "Novey looks/Siren set 23.jpeg",
+            "Novey looks/Siren set 24.jpeg",
+            "Novey looks/Siren set 25.jpeg"
+        ]
+    },
+    {
+        id: 5,
+        name: "Slit Statement",
+        price: 2199,
+        description: "Fierce yet refined,The structured black top features a striking bronze metal adjuster that cinches the silhouette with a sculptural edge, while the matching high-slit skirt adds bold fluidity and movement. This set balances sharp tailoring with daring detail, making it the perfect choice for night parties, upscale gatherings, or any moment that calls for unapologetic confidence",
+        colors: ["Vintage Red", "Classic Black", "Cream"],
+        sizes: ["XS", "S", "M", "L", "XL"],
+        dispatchTime: "2-4 days",
+        washCare: "Machine wash cold on delicate cycle. Hang to dry. Iron on medium heat if needed.",
+        images: [
+            "Novey looks/Slit statement 28.jpeg",  // Main image for dress 6
+            "Novey looks/Slit statement 29.jpeg",
+            "Novey looks/Slit statement 30.jpeg",
+            "Novey looks/Slit statement 31.jpeg"
+        ]
+    }
+];
+
+        let currentProduct = null;
+        let wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+
+       // Show product detail page
+       function showProductPage(productId) {
+    currentProduct = products[productId];
+    
+    // Hide shop page and show product page
+    document.getElementById('shopPage').style.display = 'none';
+    document.getElementById('productPage').style.display = 'block';
+    document.getElementById('pageNav').style.display = 'block';
+    
+    // Update product details
+    document.getElementById('productTitle').textContent = currentProduct.name;
+    document.getElementById('productPrice').textContent = `₹${currentProduct.price.toLocaleString()}`;
+    document.getElementById('productDescription').textContent = currentProduct.description;
+    document.getElementById('washCareText').textContent = currentProduct.washCare;
+    document.getElementById('dispatchInfo').textContent = `Dispatched in ${currentProduct.dispatchTime}`;
+    document.getElementById('selectedColor').textContent = currentProduct.colors[0];
+    
+    // Debug: Check what images we're trying to load
+    console.log('Current product images:', currentProduct.images);
+    
+    // Update main image
+    document.getElementById('mainImage').src = currentProduct.images[0];
+    
+    // Force update thumbnails with direct assignment
+    const thumbnails = document.querySelectorAll('.thumbnail img');
+    if (thumbnails.length >= 4) {
+        thumbnails[0].src = currentProduct.images[0];
+        thumbnails[1].src = currentProduct.images[1];
+        thumbnails[2].src = currentProduct.images[2];
+        thumbnails[3].src = currentProduct.images[3];
+        
+        // Debug: Check if thumbnails are being updated
+        console.log('Thumbnail 0 src:', thumbnails[0].src);
+        console.log('Thumbnail 1 src:', thumbnails[1].src);
+    }
+    
+    // Update other options
+    updateColorOptions();
+    updateSizeOptions();
+    
+    // Reset quantity and sections
+    document.getElementById('quantity').textContent = '1';
+    resetSections();
+    resetThumbnails();
+    
+    window.scrollTo(0, 0);
+    return false;
+}
+
+        // Show shop page
+        function showShopPage() {
+            document.getElementById('shopPage').style.display = 'block';
+            document.getElementById('productPage').style.display = 'none';
+            document.getElementById('pageNav').style.display = 'none';
+            window.scrollTo(0, 0);
+        }
+
+        // Update color options
+        function updateColorOptions() {
+            const colorOptions = document.getElementById('colorOptions');
+            colorOptions.innerHTML = '';
+            currentProduct.colors.forEach((color, index) => {
+                const button = document.createElement('button');
+                button.className = `color-option ${index === 0 ? 'active' : ''}`;
+                button.textContent = color;
+                button.onclick = () => selectColor(color, button);
+                colorOptions.appendChild(button);
+            });
+        }
+
+        // Update size options
+        function updateSizeOptions() {
+            const sizeOptions = document.getElementById('sizeOptions');
+            sizeOptions.innerHTML = '';
+            currentProduct.sizes.forEach(size => {
+                const button = document.createElement('button');
+                button.className = 'size-option';
+                button.textContent = size;
+                button.onclick = () => selectSize(button);
+                sizeOptions.appendChild(button);
+            });
+        }
+
+        // Reset sections
+        function resetSections() {
+            document.querySelectorAll('.section-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            document.getElementById('description').classList.add('active');
+            
+            // Reset chevrons
+            document.querySelectorAll('.chevron').forEach(chevron => {
+                chevron.style.transform = 'rotate(0deg)';
+            });
+            document.querySelector('.chevron').style.transform = 'rotate(180deg)';
+        }
+
+        // Reset thumbnails
+        function resetThumbnails() {
+            document.querySelectorAll('.thumbnail').forEach((thumb, index) => {
+                thumb.classList.toggle('active', index === 0);
+            });
+        }
+
+        // Change main image
+        function changeImage(index) {
+            if (currentProduct) {
+                document.getElementById('mainImage').src = currentProduct.images[index];
+                
+                document.querySelectorAll('.thumbnail').forEach(thumb => thumb.classList.remove('active'));
+                document.querySelectorAll('.thumbnail')[index].classList.add('active');
+            }
+        }
+
+        // Select color
+        function selectColor(color, button) {
+            document.getElementById('selectedColor').textContent = color;
+            document.querySelectorAll('.color-option').forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+        }
+
+        // Select size
+        function selectSize(button) {
+            document.querySelectorAll('.size-option').forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+        }
+
+        // Toggle collapsible sections
+        function toggleSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            const header = section.previousElementSibling;
+            const chevron = header.querySelector('.chevron');
+            
+            section.classList.toggle('active');
+            chevron.style.transform = section.classList.contains('active') ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+
+        // Quantity controls
+        function increaseQuantity() {
+            const quantityElement = document.getElementById('quantity');
+            let quantity = parseInt(quantityElement.textContent);
+            quantityElement.textContent = quantity + 1;
+        }
+
+        function decreaseQuantity() {
+            const quantityElement = document.getElementById('quantity');
+            let quantity = parseInt(quantityElement.textContent);
+            if (quantity > 1) {
+                quantityElement.textContent = quantity - 1;
+            }
+        }
+
+         function addToCart() {
+        const selectedSize = document.querySelector('.size-option.active');
+        const selectedColor = document.querySelector('.color-option.active');
+        const quantity = parseInt(document.getElementById('quantity').textContent);
+
+        if (!selectedSize) {
+            alert('Please select a size');
+            return;
+        }
+
+        const cartItem = {
+            product: currentProduct, // Make sure currentProduct is defined globally
+            size: selectedSize.textContent,
+            color: selectedColor ? selectedColor.textContent : 'Default',
+            quantity: quantity
+        };
+
+        // Save to localStorage or send to backend here if needed
+        console.log('Added to cart:', cartItem);
+        
+        // Redirect to cart.html without showing another alert
+        window.location.href = "cart.html";
+    }
+        // Wishlist functionality
+        function toggleWishlist(productId = null) {
+            const id = productId !== null ? productId : currentProduct?.id;
+            if (id === undefined) return;
+            
+            const index = wishlist.indexOf(id);
+            if (index > -1) {
+                wishlist.splice(index, 1);
+            } else {
+                wishlist.push(id);
+            }
+            
+            localStorage.setItem('wishlist', JSON.stringify(wishlist));
+        }
+
+        // WhatsApp contact
+        function contactWhatsApp() {
+            const message = currentProduct 
+                ? `Hi! I'm interested in the ${currentProduct.name} (₹${currentProduct.price.toLocaleString()}). Can you help me with more details?`
+                : 'Hi! I need help with your products. Can you assist me?';
+            
+            const whatsappUrl = `https://wa.me/1234567890?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    // Simple Modal Functions
+function showSizeChart() {
+    document.getElementById('sizeModal').style.display = 'block';
+}
+
+function hideSizeChart() {
+    document.getElementById('sizeModal').style.display = 'none';
+}
+
+function showCustomization() {
+    document.getElementById('customModal').style.display = 'block';
+}
+
+function hideCustomization() {
+    document.getElementById('customModal').style.display = 'none';
+}
+
+function openCustomizeFromSizeChart() {
+    hideSizeChart();
+    showCustomization();
+}
+
+function saveCustomization() {
+    const bust = document.getElementById('bust').value;
+    const waist = document.getElementById('waist').value;
+    const hips = document.getElementById('hips').value;
+    const length = document.getElementById('length').value;
+    
+    if (bust || waist || hips || length) {
+        alert(`Custom measurements saved!\nBust: ${bust || 'Not specified'}\nWaist: ${waist || 'Not specified'}\nHips: ${hips || 'Not specified'}\nLength: ${length || 'Not specified'}`);
+        hideCustomization();
+    } else {
+        alert('Please enter at least one measurement.');
+    }
+}
+document.addEventListener("DOMContentLoaded", function () {
+        const pageNav = document.getElementById("pageNav");
+
+        // Hide by default unless on product page
+        if (!window.location.href.includes("product")) {
+            if (pageNav) pageNav.style.display = "none";
+        }
+    });
+
+    function showshoppage() {
+        window.location.href = "shop-page"; // Or wherever your shop page is
+    }
+
+// Optional: Add hover effects to social links
+document.querySelectorAll('.social-link').forEach(link => {
+    link.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-3px)';
+    });
+    
+    link.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+    });
+});
+// Fade In Animation
+const fadeElements = document.querySelectorAll('.fade-in');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+fadeElements.forEach(element => {
+    observer.observe(element);
+});
+    </script>
+   
+    
+	 <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <span class="footer-logo">Novey.</span>
+                    <p>We believe in crafting timeless pieces that speak softly but carry strength for anyone who doesn't follow the crowd. Every stitch matters because they leave an imprint on your path.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-column">
+                    <h4 class="footer-heading">About us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-column">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Knowledge base</a></li>
+                        <li><a href="#">Live chat</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            
+            
+            
+        </div>
+    </footer>
+
+
+		<script src="js/bootstrap.bundle.min.js"></script>
+		<script src="js/tiny-slider.js"></script>
+		<script src="js/custom.js"></script>
+	</body>
+
+</html>
